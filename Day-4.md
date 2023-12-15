@@ -13,10 +13,10 @@ Implemented Dec 04, 2023
 Implemented Dec 04, 2023
 ### POST application/json
 #### Input
-```javascript
+```rs
 [{
-	"name": "{String}",
-	"strength": 0_isize,
+	"name": String,
+	"strength": isize,
 	"speed": f32,
 	"height": isize,
 	"antler_width": isize,
@@ -28,9 +28,9 @@ Implemented Dec 04, 2023
 #### Output
 200 OK
 `application/json`: 
-```json
+```rs
 {
-	"fastest": "Speeding past the finish line with a strength of {isize} is {String}",
+	"fastest": String,
 	"tallest": String,
 	"magician": String,
 	"consumer": String
