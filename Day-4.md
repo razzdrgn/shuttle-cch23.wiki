@@ -1,20 +1,37 @@
 # Endpoints
+
 ## /4/strength
+
 Implemented Dec 04, 2023
-### POST application/json
+
+### POST
+
 #### Input
-```json
+
+`application/json`:
+
+```rs
 [{ "name": String, "strength": isize }, ...]
 ```
+
 #### Output
+
 200 OK
 `text/plain`: Sum of all "strength" values
+
 ## /4/contest
+
 Implemented Dec 04, 2023
+
 ### POST application/json
+
 #### Input
+
+`application/json`
+
 ```rs
-[{
+[
+	{
 	"name": String,
 	"strength": isize,
 	"speed": f32,
@@ -25,9 +42,12 @@ Implemented Dec 04, 2023
 	"cAnD13s_3ATeN-yesT3rdAy": isize
 }, ...]
 ```
+
 #### Output
+
 200 OK
-`application/json`: 
+`application/json`:
+
 ```rs
 {
 	"fastest": String,
