@@ -13,10 +13,10 @@ Implemented Dec 04, 2023
 Implemented Dec 04, 2023
 ### POST application/json
 #### Input
-```yaml
+```javascript
 [{
-	"name": String,
-	"strength": isize,
+	"name": "{String}",
+	"strength": 0_isize,
 	"speed": f32,
 	"height": isize,
 	"antler_width": isize,
@@ -30,7 +30,7 @@ Implemented Dec 04, 2023
 `application/json`: 
 ```json
 {
-	"fastest": "Speeding past the finish line with a strength of {isize} is Dasher",
+	"fastest": "Speeding past the finish line with a strength of {isize} is {String}",
 	"tallest": String,
 	"magician": String,
 	"consumer": String
