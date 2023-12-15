@@ -13,7 +13,7 @@ Implemented Dec 04, 2023
 Implemented Dec 04, 2023
 ### POST application/json
 #### Input
-```json
+```yaml
 [{
 	"name": String,
 	"strength": isize,
@@ -21,7 +21,8 @@ Implemented Dec 04, 2023
 	"height": isize,
 	"antler_width": isize,
 	"snow_magic_power": isize,
-	"favorite_food": String, "cAnD13s_3ATeN-yesT3rdAy": isize
+	"favorite_food": String,
+	"cAnD13s_3ATeN-yesT3rdAy": isize
 }, ...]
 ```
 #### Output
@@ -29,7 +30,7 @@ Implemented Dec 04, 2023
 `application/json`: 
 ```json
 {
-	"fastest": String,
+	"fastest": "Speeding past the finish line with a strength of {isize} is Dasher",
 	"tallest": String,
 	"magician": String,
 	"consumer": String
