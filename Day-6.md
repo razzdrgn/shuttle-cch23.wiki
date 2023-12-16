@@ -2,11 +2,14 @@
 
 ## /6
 
+Implemented Dec 06, 2023
+
 ### POST
 
 #### Input
 
-`text/plain`
+`text/plain`:
+String with which to count elves and shelves.
 
 #### Output
 
@@ -20,3 +23,5 @@
 	"shelf with no elf on it", usize
 }
 ```
+
+JSON Object map containing the number of elves, elves on shelves, and shelves without elves. Counts overlapping matches.
